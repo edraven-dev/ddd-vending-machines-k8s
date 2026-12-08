@@ -29,7 +29,7 @@ spec:
     spec:
       containers:
         - name: snack-machine
-          image: ghcr.io/edraven-dev/ddd-vending-machines/snack-machine:fd0313d2e40d3222e66e77bd928c77328700923a
+          image: ghcr.io/edraven-dev/ddd-vending-machines/snack-machine:1d09688cfd9d006487ab668bb3ff942a105b5925
           ports:
             - containerPort: 3000
           env:
