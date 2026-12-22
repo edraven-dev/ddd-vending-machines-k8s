@@ -32,7 +32,7 @@ spec:
     spec:
       containers:
         - name: management
-          image: ghcr.io/edraven-dev/ddd-vending-machines/management:e9f3dc829917467d55f1c52124ecbf9496dad84f
+          image: ghcr.io/edraven-dev/ddd-vending-machines/management:ebd95e4dffe2fb0f8ed3827ae973c67d45462b29
           ports:
             - containerPort: 3000
           env:
