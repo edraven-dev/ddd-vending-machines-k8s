@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: event-store
-          image: ghcr.io/edraven-dev/ddd-vending-machines/event-store:b760719715c8c009ddf5469c76507d0cabc067d5
+          image: ghcr.io/edraven-dev/ddd-vending-machines/event-store:00a25d3839887fc90e25c110ffc23d3e3b80ecda
           ports:
             - containerPort: 3000
           env:
