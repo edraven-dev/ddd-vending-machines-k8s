@@ -29,7 +29,7 @@ spec:
     spec:
       containers:
         - name: atm
-          image: ghcr.io/edraven-dev/ddd-vending-machines/atm:aa4b36f1a64b64fb76d9a3999e97d7b7ef72a3fa
+          image: ghcr.io/edraven-dev/ddd-vending-machines/atm:5ce90cfa47b92c745e41b5719be793ff49e8288f
           ports:
             - containerPort: 3000
           env:
